@@ -65,8 +65,12 @@ To insert a document into a collection we can use the insert_one() method:
 
 The most basic type of query that can be performed in MongoDB is find_one(). This method returns a single document matching a query (or None if there are no matches). It is useful when you know there is only one matching document, or are only interested in the first match.
 
+* Example 1  
+
 `>>> posts.find_one()`  
 `{u'date': datetime.datetime(...), u'text': u'My first blog post!', u'_id': ObjectId('...'), u'author': u'Mike', u'tags': [u'mongodb', u'python', u'pymongo']}`  
+
+* Example 2  
 
 `>>> posts.find_one({"author": "Mike"})`  
 `{u'date': datetime.datetime(...), u'text': u'My first blog post!', u'_id': ObjectId('...'), u'author': u'Mike', u'tags': [u'mongodb', u'python', u'pymongo']}`  
@@ -102,6 +106,55 @@ To get more than a single document as the result of a query we use the find() me
   
 `{u'date': datetime.datetime(...), u'text': u'My first blog post!', u'_id': ObjectId('...'), u'author': u'Mike', u'tags': [u'mongodb', u'python', u'pymongo']}`  
 `{u'date': datetime.datetime(2009, 11, 12, 11, 14), u'text': u'Another post!', u'_id': ObjectId('...'), u'author': u'Mike', u'tags': [u'bulk', u'insert']}`  
+
+=
+
+**Counting**  
+
+* Example 1  
+
+`>>> posts.count()`  
+`3`  
+
+* Example 2  
+
+`>>> posts.find({"author": "Mike"}).count()`  
+`2`  
+
+=
+
+**Range Queries**  
+
+MongoDB supports many different types of [advanced queries](http://docs.mongodb.org/manual/reference/operator/). Here we use the special "$lt" operator to do a range query, and also call sort() to sort the results by author.  
+
+`>>> d = datetime.datetime(2009, 11, 12, 12)`  
+`>>> for post in posts.find({"date": {"$lt": d}}).sort("author"):`  
+`...   print post`  
+`{u'date': datetime.datetime(2009, 11, 10, 10, 45), u'text': u'and pretty easy too!', u'_id': ObjectId('...'), u'author': u'Eliot', u'title': u'MongoDB is fun'}`  
+`{u'date': datetime.datetime(2009, 11, 12, 11, 14), u'text': u'Another post!', u'_id': ObjectId('...'), u'author': u'Mike', u'tags': [u'bulk', u'insert']}`  
+
+=
+
+**Indexing**  
+
+To make the above query fast we can add a compound index on "date" and "author". To start, lets use the explain() method to get some information about how the query is being performed without the index:  
+
+`>>> posts.find({"date": {"$lt": d}}).sort("author").explain()["cursor"]`  
+`u'BasicCursor'`  
+`>>> posts.find({"date": {"$lt": d}}).sort("author").explain()["nscanned"]`  
+`3`  
+
+We can see that the query is using the BasicCursor and scanning over all 3 documents in the collection. Now let’s add a compound index and look at the same information:  
+
+`>>> from pymongo import ASCENDING, DESCENDING`  
+`>>> posts.create_index([("date", DESCENDING), ("author", ASCENDING)])`  
+`u'date_-1_author_1'`  
+`>>> posts.find({"date": {"$lt": d}}).sort("author").explain()["cursor"]`  
+`u'BtreeCursor date_-1_author_1'`  
+`>>> posts.find({"date": {"$lt": d}}).sort("author").explain()["nscanned"]`  
+`2`  
+
+Now the query is using a BtreeCursor (the index) and only scanning over the 2 matching documents.
 
 =
 
