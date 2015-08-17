@@ -70,6 +70,24 @@ Checks out a different branch – switches branches by updating the index, worki
 
 =
 
+**Create a new repository on the command line**  
+
+    $ echo "# server-RBpi-" >> README.md  
+    $ git init  
+    $ git add README.md  
+    $ git commit -m "first commit"  
+    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git  
+    $ git push -u origin master  
+
+=
+
+**Push an existing repository from the command line**  
+
+    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git  
+    $ git push -u origin master  
+
+=
+
 **For more information visit**  
 
 [GIT Tutorial: Commands](https://www.siteground.com/tutorials/git/commands.htm)
