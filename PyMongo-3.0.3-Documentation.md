@@ -3,7 +3,7 @@ This tutorial is intended as an introduction to working with MongoDB and PyMongo
 
 **Start the mongo server**
 
-`mongod --dbpath ~/Documents/server/data/db`  
+`$ mongod --dbpath ~/Documents/server/data/db`  
 
 =
 
