@@ -44,3 +44,9 @@ Then edit the mysite/settings.py file, and change the INSTALLED_APPS setting to 
       'django.contrib.staticfiles',  
       'NAME_APP',  
     )
+
+=
+
+**To find more information, visit** 
+
+https://docs.djangoproject.com/en/1.8/[Django 1.8 Documentation]
