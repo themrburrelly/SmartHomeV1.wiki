@@ -49,4 +49,4 @@ Then edit the mysite/settings.py file, and change the INSTALLED_APPS setting to 
 
 **To find more information, visit** 
 
-https://docs.djangoproject.com/en/1.8/[Django 1.8 Documentation]
+[Django 1.8 Documentation](https://docs.djangoproject.com/en/1.8/)
