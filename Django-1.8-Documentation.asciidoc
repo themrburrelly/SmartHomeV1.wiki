@@ -1,7 +1,7 @@
 # Tutorial
 **Creating a project**  
 
-`$ django-admin startproject NAME_PROJECT`  
+    $ django-admin startproject NAME_PROJECT  
 
 This will create a mysite directory in your current directory.
 
@@ -9,7 +9,7 @@ This will create a mysite directory in your current directory.
 
 **Database setup**  
 
-`$ python manage.py migrate`  
+    $ python manage.py migrate  
 
 The migrate command looks at the INSTALLED_APPS setting and creates any necessary database tables according to the database settings in your mysite/settings.py file and the database migrations shipped with the app (we’ll cover those later).  
 
@@ -19,27 +19,28 @@ The migrate command looks at the INSTALLED_APPS setting and creates any necessar
 
 To run the server on your computer (port: 127.0.0.1:8000):  
 
-`$ python manage.py runserver`  
+    $ python manage.py runserver  
 
 instead you can run the server on the local home network as such:  
 
-`$ sudo python manage.py runserver 192.168.1.#n:80`  
+    $ sudo python manage.py runserver 192.168.1.#n:80  
 
 =
 
 **Create an app**  
 
-`$ python manage.py startapp NAME_APP`  
+    $ python manage.py startapp NAME_APP  
 
 Then edit the mysite/settings.py file, and change the INSTALLED_APPS setting to include the string 'polls'. So it’ll look like this:
 
-> **mysite/settings.py**  
-> INSTALLED_APPS = (  
->     'django.contrib.admin',  
->     'django.contrib.auth',  
->     'django.contrib.contenttypes',  
->     'django.contrib.sessions',  
->     'django.contrib.messages',  
->     'django.contrib.staticfiles',  
->     'NAME_APP',  
-> )
+**mysite/settings.py**  
+
+    INSTALLED_APPS = (  
+      'django.contrib.admin',  
+      'django.contrib.auth',  
+      'django.contrib.contenttypes',  
+      'django.contrib.sessions',  
+      'django.contrib.messages',  
+      'django.contrib.staticfiles',  
+      'NAME_APP',  
+    )
