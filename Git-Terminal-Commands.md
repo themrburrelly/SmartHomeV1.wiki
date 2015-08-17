@@ -76,14 +76,14 @@ Checks out a different branch – switches branches by updating the index, worki
     $ git init  
     $ git add README.md  
     $ git commit -m "first commit"  
-    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git  
+    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git 
     $ git push -u origin master  
 
 =
 
 **Push an existing repository from the command line**  
 
-    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git  
+    $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git 
     $ git push -u origin master  
 
 =
