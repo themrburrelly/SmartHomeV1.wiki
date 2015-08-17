@@ -70,7 +70,7 @@ Checks out a different branch – switches branches by updating the index, worki
 
 =
 
-**Create a new repository on the command line**  
+**Create a new repository**  
 
     $ echo "# server-RBpi-" >> README.md  
     $ git init  
@@ -81,7 +81,7 @@ Checks out a different branch – switches branches by updating the index, worki
 
 =
 
-**Push an existing repository from the command line**  
+**Push an existing repository**  
 
     $ git remote add origin https://github.com/themrburrelly/server-RBpi-.git
     $ git push -u origin master  
