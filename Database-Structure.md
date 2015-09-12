@@ -20,7 +20,10 @@
                  "element_id": <ObjectId1>,
                  "pin": 2,
                  "state": 0,
-                 "time_log": [datetime.datetime.utcnow(),datetime.datetime.utcnow()]
+                 "time_log": [datetime.datetime.utcnow(),...]
+              }
+
+=
 
 
 
