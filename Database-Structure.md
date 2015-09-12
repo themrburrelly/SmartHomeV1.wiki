@@ -2,7 +2,8 @@
 
 **HomeElements**
 
-    element = {
+              {
+                 "_id": <ObjectId1>,
                  "date": datetime.datetime.utcnow(),
                  "name": "light",
                  "metadata": 2,
@@ -11,3 +12,15 @@
               }
 
 =
+
+**Lights**
+
+              {
+                 "_id": <ObjectId2>,
+                 "element_id": <ObjectId1>,
+                 "pin": 2,
+                 "state": 0,
+                 "time_log": [datetime.datetime.utcnow(),datetime.datetime.utcnow()]
+
+
+
