@@ -13,10 +13,11 @@
 
 =
 
-**Lights**
+**Outputs**
 
               {
                  "_id": <ObjectId2>,
+                 "name": "Main Light",
                  "pin": 2,
                  "state": 0,
                  "time_log": [datetime.datetime.utcnow(),...]
