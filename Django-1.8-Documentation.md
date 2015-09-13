@@ -47,6 +47,16 @@ Then edit the mysite/settings.py file, and change the INSTALLED_APPS setting to 
 
 =
 
+**Useful Links**
+
+[Template Tags and Filters](https://docs.djangoproject.com/en/1.8/ref/templates/builtins/#built-in-filter-reference)
+
+[Models Query Sets](https://docs.djangoproject.com/en/1.8/ref/models/querysets/)
+
+[Model Fields](https://docs.djangoproject.com/en/1.8/ref/models/fields/)
+
+=
+
 **To find more information, visit** 
 
 [Django 1.8 Documentation](https://docs.djangoproject.com/en/1.8/)
