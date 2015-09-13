@@ -50,3 +50,4 @@ Then edit the mysite/settings.py file, and change the INSTALLED_APPS setting to 
 **To find more information, visit** 
 
 [Django 1.8 Documentation](https://docs.djangoproject.com/en/1.8/)
+https://docs.djangoproject.com/en/1.6/ref/models/querysets/
