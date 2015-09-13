@@ -25,5 +25,23 @@
 
 =
 
+**Inputs**
 
+              {
+                 "_id": <ObjectId3>,
+                 "name": "temperature",
+                 "pin": 24,
+                 "metadata": 25,
+                 "log": [25,24,26,24...]
+              }
+
+              {
+                 "_id": <ObjectId4>,
+                 "name": "humidity",
+                 "pin": 24,
+                 "metadata": 45,
+                 "log": [45,46,47...]
+              }
+
+=
 
