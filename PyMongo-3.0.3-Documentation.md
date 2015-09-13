@@ -209,3 +209,15 @@ Now the query is using a BtreeCursor (the index) and only scanning over the 2 ma
 **For more information**
 
 [PyMongo 3.0.3 Documentation](https://api.mongodb.org/python/current/tutorial.html)
+
+=
+
+**Pymongo for Django**
+
+Installation:
+
+    $ pip install git+https://github.com/django-nonrel/django
+    $ pip install git+https://github.com/django-nonrel/djangotoolbox
+    $ pip install git+https://github.com/django-nonrel/mongodb-engine
+
+[Django Mongodb Engine](http://django-mongodb-engine.readthedocs.org/en/latest/index.html)
