@@ -5,6 +5,8 @@ This tutorial is intended as an introduction to working with MongoDB and PyMongo
 
     $ mongod --dbpath ~/Documents/server/data/db
 
+> Use the binari folder bin_3.x.x on mac or linux. Insted use the folder bin_2.6.3_ARM on the RaspberryPi 2.
+
 =
 
 **Importing the library**
