@@ -88,6 +88,13 @@ Checks out a different branch – switches branches by updating the index, worki
 
 =
 
+**Force Git to overwrite local files on pull**
+
+    $ git fetch --all
+    $ git reset --hard origin/master
+
+=
+
 **For more information visit**  
 
 [GIT Tutorial: Commands](https://www.siteground.com/tutorials/git/commands.htm)
