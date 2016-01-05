@@ -6,8 +6,6 @@ This tutorial is intended as an introduction to working with MongoDB and PyMongo
     $ --journal -> for db less than 2Gb.
     $ --repair  -> repairs database after unexpected close.
 
-> Use the binari folder bin_3.x.x on mac or linux. Insted use the folder bin_2.6.3_ARM on the RaspberryPi 2.
-
 =
 
 **Start the mongo server**
