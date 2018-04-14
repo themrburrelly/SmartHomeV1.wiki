@@ -21,10 +21,12 @@
 </table>
 
 <h3>Recovery</h3>
-1. `$ sudo /etc/init.d/apache2 stop`
-1. `$ source server_env/bin/activate`
-1. `$ cd server`
-1. `$ mongodb/bin_2.6.3_ARM/mongod --repair --dbpath ~/server/data/db/`
-1. `$ mongodb/bin_2.6.3_ARM/mongod --journal --dbpath ~/server/data/db/ &`
-1. `$ sudo python manage.py runserver 192.168.1.20:80 &`
-1. `$ sudo python main.py`
+```
+$ sudo /etc/init.d/apache2 stop
+$ source server_env/bin/activate
+$ cd server
+$ mongodb/bin_2.6.3_ARM/mongod --repair --dbpath ~/server/data/db/
+$ mongodb/bin_2.6.3_ARM/mongod --journal --dbpath ~/server/data/db/ &
+$ sudo python manage.py runserver 192.168.1.20:80 &
+$ sudo python main.py
+```
