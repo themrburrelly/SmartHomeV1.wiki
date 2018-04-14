@@ -21,7 +21,8 @@
 </table>
 
 <h3>Recovery</h3>
-```$ sudo /etc/init.d/apache2 stop
+```
+$ sudo /etc/init.d/apache2 stop
 $ source server_env/bin/activate
 $ cd server
 $ mongodb/bin_2.6.3_ARM/mongod --repair --dbpath ~/server/data/db/
