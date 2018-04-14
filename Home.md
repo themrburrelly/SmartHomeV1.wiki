@@ -21,6 +21,7 @@
 </table>
 
 <h3>Recovery</h3>
+
 ```
 sudo /etc/init.d/apache2 stop
 source server_env/bin/activate
